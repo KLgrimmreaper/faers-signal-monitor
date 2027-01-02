@@ -1,6 +1,6 @@
 # drug and reaction pairs by prr
 
-generated 2027-01-01 from the local events table
+generated 2027-01-02 from the local events table
 
 - reports in the table: 0
 - event rows: 0
